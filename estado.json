@@ -1,0 +1,20 @@
+{
+ "actualizado": "2:37 a. m.",
+ "claude": {
+  "estado": "trabajando",
+  "hora": "2:37 a. m."
+ },
+ "chatgpt": {
+  "dato": "9:35 p. m.",
+  "semana": 57,
+  "renueva_semana": "sáb 26, 5:17 p. m.",
+  "cinco_h": 0
+ },
+ "gemini": {
+  "semana": 28,
+  "renueva_semana": "sáb 26, 11:04 p. m.",
+  "cinco_h": 9,
+  "renueva_cinco_h": "jue 24, 2:35 a. m.",
+  "dato": "9:49 p. m."
+ }
+}
